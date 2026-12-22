@@ -32,7 +32,7 @@
 - 🎨 UI/UX & Frontend Web Designer (`HTML5`, `CSS3`, `JavaScript`, `Figma`).
 - 📚 Currently learning **Machine Learning, SQL & Data Structures**.
 - 🤝 Looking to collaborate on **Python, Data Science & AI/ML** projects.
-- 📫 Reach me at: **your.email@gmail.com**
+- 📫 Reach me at: **hastivaghasiya255@gmail.com**
 
 ---
 
