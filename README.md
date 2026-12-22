@@ -1,46 +1,74 @@
-# Hi, I'm Hasti Vaghasiya 👋
+<!-- Auto-Generated Header Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=210§ion=header&text=HASTI%20VAGHASIYA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%26%20AI%2FML%20%7C%20Python%20%7C%20SQL%20%7C%20UI%2FUX&descAlignY=62&descSize=16" width="100%" />
+</p>
 
-**BCA (Hons.) Data Science & AI/ML Student | Python & Machine Learning Developer**
+<!-- Animated Typing Subtitle -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=70A5FD¢er=true&vCenter=true&width=600&lines=BCA+(Hons.)+Data+Science+%26+AI%2FML+Student;Python+%7C+Machine+Learning+%7C+Flask+%7C+Streamlit;Open+to+Internships+%26+Tech+Opportunities" alt="Typing SVG" />
+</p>
 
-I build practical machine learning apps, automated ML workflows, and data-driven web applications using Python, Scikit-learn, Flask, Streamlit, and SQL. Currently looking for **Data Science, AI/ML, or Python internship / entry-level opportunities**.
+### Connect with me. 😊
 
----
-
-### 🛠️ Tech Stack
-
-- **Languages:** Python, SQL, Java, C, HTML5, CSS3, JavaScript
-- **Data Science & ML:** NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn
-- **Web & Frameworks:** Flask, Streamlit, Spring Boot, JDBC
-- **Databases & Tools:** MySQL, Git, GitHub, VS Code, Google Colab, Figma
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| **AutoML Studio Pro** (`auto_ml_pipeline`) | End-to-end automated machine learning pipeline dashboard for model training & evaluation | Python, Streamlit, Scikit-learn |
-| **Fake News Detection** (`Fake-News-Detection`) | ML web application that classifies news articles as real or fake | Python, Scikit-learn, Flask |
-| **Indian Stock Prediction System** (`stock_pridiction`) | Stock market analysis & price prediction web app with user auth and market dashboards | Python, Flask, Pandas, MySQL |
-| **My Perfume** | Multi-page responsive e-commerce frontend website | HTML5, CSS3, JavaScript |
-
----
-
-### 🎓 Education & Highlights
-
-- **BCA in Data Science & AI/ML** — Noble University (2025 – Present)
-- Participated in **Codeversity 2026** & **Bank of Baroda Hackathon** at IIT Gandhinagar
+<p align="left">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/hastivaghasiya255-abcd" target="blank">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://instagram.com/YOUR_INSTAGRAM" target="blank">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:your.email@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
 ---
 
-### 📫 Connect With Me
+### About Me. 😊
 
-- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)
-- **Email:** hastivaghasiya255@gmail.com
+- 🎓 Pursuing **BCA (Hons.) in Data Science & AI/ML** at Noble University.
+- 💻 Code 💻 ➔ Eat 🍽️ ➔ Sleep 💤 ➔ Repeat 🔄.
+- 🤖 Python & Machine Learning Developer (`Scikit-learn`, `Pandas`, `NumPy`, `Flask`, `Streamlit`).
+- 🎨 UI/UX & Frontend Web Designer (`HTML5`, `CSS3`, `JavaScript`, `Figma`).
+- 📚 Currently learning **Machine Learning, SQL & Data Structures**.
+- 🤝 Looking to collaborate on **Python, Data Science & AI/ML** projects.
+- 📫 Reach me at: **your.email@gmail.com**
 
 ---
 
-### 📊 GitHub Stats
+### Tech Stack 🛠️
 
-![Hasti's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,c,mysql,flask,html,css,js,figma,git,github,vscode&theme=dark" alt="Tech Stack" />
+</p>
+
+---
+
+### Stats 📊
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://streak-stats.demolab.com/?user=hastivaghasiya255-abcd&theme=tokyonight&hide_border=false" alt="GitHub Streak" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=hastivaghasiya255-abcd&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hastivaghasiya255-abcd&layout=compact&theme=tokyonight" alt="Most Used Languages" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hastivaghasiya255-abcd&theme=tokyonight" alt="Profile Summary" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<!-- Auto-Generated Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=100§ion=footer" width="100%" />
+</p>
